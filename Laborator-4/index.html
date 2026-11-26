@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laborator 4 – Liste și metodele Array</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Laborator 4 – Liste și metodele Array</h1>
+<p>Exercițiile 1 și 2 se văd în consolă (F12 → Console).</p>
+
+<section>
+  <h2>Exercițiile 3 și 4 – Lista de cumpărături</h2>
+  <input type="text" id="produsInput" placeholder="Produs">
+  <button onclick="adaugaSfarsit()">Adaugă la sfârșit</button>
+  <button onclick="adaugaInceput()">Adaugă la început</button>
+  <button onclick="stergePrimul()">Șterge primul</button>
+  <button onclick="stergeUltimul()">Șterge ultimul</button>
+  <p id="listaProduse"></p>
+</section>
+
+<section>
+  <h2>Exercițiul 5 – Catalog electronic</h2>
+
+  <div>
+    Nume: <input type="text" id="numeInput"><br>
+    Vârsta: <input type="number" id="varstaInput"><br>
+    Nota: <input type="number" id="notaInput" min="1" max="10"><br>
+    <button onclick="adaugaElev()">Adaugă elev</button>
+  </div>
+  <hr>
+  <div>
+    Numele elevului: <input type="text" id="stergeInput">
+    <button onclick="stergeElev()">Șterge elev</button>
+  </div>
+  <hr>
+  <div>
+    Caută elev: <input type="text" id="cautaInput">
+    <button onclick="cautaElev()">Caută</button>
+    <div id="rezultatCautare" class="msg"></div>
+  </div>
+  <hr>
+  <h3>CATALOG ELECTRONIC</h3>
+  <p id="numarElevi" class="msg"></p>
+  <div id="catalog"></div>
+  <div id="mesajCatalog" class="msg"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

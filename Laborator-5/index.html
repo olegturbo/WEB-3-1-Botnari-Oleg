@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalogul studenților</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="page-header">
+    <div>
+      <p class="eyebrow">Laborator JavaScript</p>
+      <h1>Catalogul studenților</h1>
+      <p class="subtitle">Administrarea studenților și experimentarea proprietăților Flexbox.</p>
+    </div>
+    <div class="total-box">
+      <span id="student-count">0</span>
+      <span>studenți</span>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Sarcina 2</p>
+          <h2>Adaugă un student</h2>
+        </div>
+      </div>
+
+      <form id="student-form">
+        <div class="form-grid">
+          <label>
+            Nume și prenume
+            <input type="text" id="name" name="name" placeholder="Ex.: Ion Popescu" required>
+          </label>
+          <label>
+            Grupa
+            <input type="text" id="group" name="group" placeholder="Ex.: DAW-241" required>
+          </label>
+          <label>
+            Vârsta
+            <input type="number" id="age" name="age" min="14" max="100" step="1" placeholder="Ex.: 20" required>
+          </label>
+          <label>
+            Specialitatea
+            <input type="text" id="specialty" name="specialty" placeholder="Ex.: Dezvoltare Web" required>
+          </label>
+          <label class="full-width">
+            Avatar (URL imagine)
+            <input type="url" id="avatar" name="avatar" placeholder="https://... (opțional)">
+          </label>
+        </div>
+        <div class="form-actions">
+          <button class="button primary" type="submit">Adaugă student</button>
+          <button class="button secondary" type="reset">Resetează</button>
+        </div>
+        <p id="form-message" class="form-message" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Sarcina 4</p>
+          <h2>Setări Flexbox</h2>
+        </div>
+      </div>
+
+      <div class="controls-grid">
+        <label>
+          <span>justify-content</span>
+          <select id="justify-control">
+            <option value="flex-start">flex-start</option>
+            <option value="center">center</option>
+            <option value="flex-end">flex-end</option>
+            <option value="space-between">space-between</option>
+            <option value="space-around">space-around</option>
+            <option value="space-evenly">space-evenly</option>
+          </select>
+        </label>
+        <label>
+          <span>align-items</span>
+          <select id="align-control">
+            <option value="stretch">stretch</option>
+            <option value="flex-start">flex-start</option>
+            <option value="center">center</option>
+            <option value="flex-end">flex-end</option>
+            <option value="baseline">baseline</option>
+          </select>
+        </label>
+        <label>
+          <span>flex-wrap</span>
+          <select id="wrap-control">
+            <option value="wrap">wrap</option>
+            <option value="nowrap">nowrap</option>
+          </select>
+        </label>
+        <label>
+          <span>gap: <strong id="gap-value">16</strong> px</span>
+          <input type="range" id="gap-control" min="0" max="48" value="16">
+        </label>
+      </div>
+      <p class="hint">Modifică valorile și observă cum se schimbă poziția și distanța dintre carduri.</p>
+    </section>
+
+    <section class="students-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Sarcinile 1 și 3</p>
+          <h2>Lista studenților</h2>
+        </div>
+        <span class="list-label">Carduri generate din JavaScript</span>
+      </div>
+      <div id="students-container" class="students-container" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Proiect realizat cu HTML, CSS și JavaScript.</p>
+  </footer>
+</body>
+</html>
