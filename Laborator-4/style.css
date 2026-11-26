@@ -1,4 +1,5 @@
 body {
+<<<<<<< HEAD
   font-family: Arial, sans-serif;
   max-width: 760px;
   margin: 20px auto;
@@ -30,4 +31,37 @@ button {
 .msg {
   font-weight: bold;
   margin-top: 8px;
+=======
+    font-family: Arial, sans-serif;
+    max-width: 760px;
+    margin: 20px auto;
+    padding: 0 12px;
+}
+
+section {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 14px;
+    margin-bottom: 20px;
+}
+
+input {
+    padding: 6px;
+    margin: 3px 0;
+}
+
+button {
+    padding: 6px 12px;
+    margin: 3px 2px;
+    cursor: pointer;
+}
+
+.elev {
+    margin: 8px 0;
+}
+
+.msg {
+    font-weight: bold;
+    margin-top: 8px;
+>>>>>>> df05d38b8bc303b752a73a0a2a6bfb15d7dc2073
 }

@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 // Menu script start
 let menu = document.querySelector("#menu-bar");
 let navbar = document.querySelector(".navbar");
@@ -22,3 +23,8 @@ function fadeOut() {
 }
 fadeOut();
 //Loaded script end
+=======
+function arataText() {
+    document.getElementById("text").innerHTML = "Aceasta este informația afișată de JavaScript.";
+}
+>>>>>>> df05d38b8bc303b752a73a0a2a6bfb15d7dc2073
